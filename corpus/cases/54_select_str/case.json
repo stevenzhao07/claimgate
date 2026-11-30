@@ -1,0 +1,23 @@
+{
+ "name": "54_select_str",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "select",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": "z/uibc-core",
+   "select": {
+    "field": "full",
+    "value": "z/uibc-core",
+    "pick": "full"
+   }
+  }
+ ],
+ "expect": {
+  "A": "PASS:eq-match"
+ }
+}

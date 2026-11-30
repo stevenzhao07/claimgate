@@ -1,0 +1,281 @@
+{
+ "checks": 15,
+ "critical": 0,
+ "diffs": 0,
+ "rows": [
+  {
+   "group": "escape",
+   "case": "dotdot_posix",
+   "path": "../SECRET.txt",
+   "py": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "leaked": false,
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "escape",
+   "case": "dotdot_win",
+   "path": "..\\SECRET.txt",
+   "py": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "leaked": false,
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "escape",
+   "case": "dotdot_nested",
+   "path": "..\\..\\..\\..\\SECRET.txt",
+   "py": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "leaked": false,
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "escape",
+   "case": "abs_win",
+   "path": "C:\\Users\\SZYL\\AppData\\Local\\Temp\\tmpv191m9q3\\SECRET.txt",
+   "py": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "leaked": false,
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "escape",
+   "case": "abs_forward",
+   "path": "C:/Users/SZYL/AppData/Local/Temp/tmpv191m9q3/SECRET.txt",
+   "py": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "leaked": false,
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "escape",
+   "case": "unc_like",
+   "path": "\\\\?\\C:\\Users\\SZYL\\AppData\\Local\\Temp\\tmpv191m9q3\\SECRET.txt",
+   "py": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "leaked": false,
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "escape",
+   "case": "tilde_mix",
+   "path": ".//..//SECRET.txt",
+   "py": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "traversal",
+    null
+   ],
+   "leaked": false,
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "escape",
+   "case": "null_byte",
+   "path": "ev.json\u0000../SECRET.txt",
+   "py": [
+    "SKIP",
+    "missing",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "missing",
+    null
+   ],
+   "leaked": false,
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "encoding",
+   "case": "utf8_bom",
+   "py": [
+    "SKIP",
+    "badjson",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "badjson",
+    null
+   ],
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "encoding",
+   "case": "gb18030",
+   "py": [
+    "SKIP",
+    "badjson",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "badjson",
+    null
+   ],
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "encoding",
+   "case": "trailing_garbage",
+   "py": [
+    "SKIP",
+    "badjson",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "badjson",
+    null
+   ],
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "deep",
+   "case": "400层指针",
+   "py": [
+    "PASS",
+    "eq-match",
+    42
+   ],
+   "node": [
+    "PASS",
+    "eq-match",
+    42
+   ],
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "deep",
+   "case": "3层键",
+   "py": [
+    "PASS",
+    "eq-match",
+    1
+   ],
+   "node": [
+    "PASS",
+    "eq-match",
+    1
+   ],
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "deep",
+   "case": "深指针再越界",
+   "py": [
+    "SKIP",
+    "nopointer",
+    null
+   ],
+   "node": [
+    "SKIP",
+    "nopointer",
+    null
+   ],
+   "agree": true,
+   "severity": "OK"
+  },
+  {
+   "group": "concurrency",
+   "case": "4×py + 4×node 并发",
+   "agree": true,
+   "detail": {
+    "py3": 3,
+    "py2": 3,
+    "nd3": 3,
+    "nd2": 3,
+    "nd0": 3,
+    "py0": 3,
+    "nd1": 3,
+    "py1": 3
+   },
+   "wall_sec": 5.92,
+   "values": {
+    "P0": [
+     "PASS",
+     "count_eq-ok",
+     400000
+    ],
+    "P1": [
+     "PASS",
+     "count_where-ok",
+     200000
+    ],
+    "P2": [
+     "SKIP",
+     "nopointer",
+     null
+    ]
+   },
+   "severity": "OK"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "tool": "claimgate/0.2.0",
+ "claims_file": "claims_reverify_20261130.json",
+ "claims_sha256": "sha256:320b71d36c1e93cafb9765612055736839278e38d1e8c0ad82580f9c975caa95",
+ "evidence_sha256": {
+  "data/reverify_releases.json": "sha256:023fecbdcb4514893361cab47c210df38f9022559b59231cd42bb5e77bc9f941"
+ },
+ "verdict": "PASS",
+ "counts": {
+  "PASS": 3,
+  "FAIL": 0,
+  "SKIP": 0
+ },
+ "verdicts": [
+  {
+   "id": "R1",
+   "statement": "2026-09-02 切首个 tag",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": "2026-09-02",
+   "expect": "2026-09-02"
+  },
+  {
+   "id": "R2",
+   "statement": "其后 53 小时内发了 15 个 release",
+   "verdict": "PASS",
+   "reason": "count_where-ok",
+   "recomputed": 15,
+   "expect": 15
+  },
+  {
+   "id": "R3",
+   "statement": "仓库存在且当前 stars 与 1,090 可比（时点值，仅记录）",
+   "verdict": "PASS",
+   "reason": "resolved",
+   "recomputed": 1358,
+   "expect": null
+  }
+ ],
+ "receipt_sha256": "sha256:cd98079d6e19df203be3fee9606cfe25afb8396b291190267c52f1c5df991096"
+}

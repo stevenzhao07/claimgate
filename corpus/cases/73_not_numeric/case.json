@@ -1,0 +1,18 @@
+{
+ "name": "73_not_numeric",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "gte",
+   "evidence": {
+    "file": "unicode.json",
+    "pointer": "txt"
+   },
+   "expect": 1
+  }
+ ],
+ "expect": {
+  "A": "FAIL:not-numeric"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "name": "65_mixed_three",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "totals.stars"
+   },
+   "expect": 173
+  },
+  {
+   "id": "B",
+   "statement": "B",
+   "op": "eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "totals.stars"
+   },
+   "expect": 999
+  },
+  {
+   "id": "C",
+   "statement": "C",
+   "op": "eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "missing.key"
+   },
+   "expect": 1
+  }
+ ],
+ "expect": {
+  "A": "PASS:eq-match",
+  "B": "FAIL:eq-mismatch",
+  "C": "SKIP:nopointer"
+ }
+}

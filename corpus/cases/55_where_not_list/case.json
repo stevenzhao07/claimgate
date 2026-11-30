@@ -1,0 +1,23 @@
+{
+ "name": "55_where_not_list",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "count_where",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "totals.stars"
+   },
+   "expect": 1,
+   "where": {
+    "field": "stars",
+    "op": "eq",
+    "value": 173
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:where-not-list"
+ }
+}

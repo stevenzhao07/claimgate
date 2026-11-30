@@ -1,0 +1,14 @@
+向量统计：eq=14, gte=4, lte=2, approx_rel=9, exists=2, sum_eq=5, count_eq=4, count_where=4, select=5, pct_of=4, delta_pct=2
+  判定层 eq           14/14  
+  判定层 exists       2/2  
+  判定层 gte          4/4  
+  判定层 lte          2/2  
+  判定层 approx_rel   9/9  
+  判定层 sum_eq       5/5  
+  判定层 count_eq     4/4  
+  判定层 count_where  4/4  
+  判定层 select       5/5  
+  判定层 pct_of       2/4  
+  判定层 delta_pct    2/2  
+判定层合计 53/55 = 96.4%
+已写 layer_eval.json

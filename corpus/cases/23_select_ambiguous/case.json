@@ -1,0 +1,23 @@
+{
+ "name": "23_select_ambiguous",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "select",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "dup[*]"
+   },
+   "expect": "a",
+   "select": {
+    "field": "full",
+    "value": "a",
+    "pick": "full"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:select-ambiguous"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "name": "35_file_missing",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "eq",
+   "evidence": {
+    "file": "nope.json",
+    "pointer": "totals.stars"
+   },
+   "expect": 173
+  }
+ ],
+ "expect": {
+  "A": "SKIP:missing"
+ }
+}

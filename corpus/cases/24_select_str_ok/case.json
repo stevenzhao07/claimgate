@@ -1,0 +1,23 @@
+{
+ "name": "24_select_str_ok",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "select",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": "z/zero",
+   "select": {
+    "field": "full",
+    "value": "z/zero",
+    "pick": "full"
+   }
+  }
+ ],
+ "expect": {
+  "A": "PASS:eq-match"
+ }
+}

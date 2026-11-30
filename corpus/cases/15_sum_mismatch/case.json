@@ -1,0 +1,19 @@
+{
+ "name": "15_sum_mismatch",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "sum_eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*].clones_14d",
+    "aggregate": "sum"
+   },
+   "expect": 70000
+  }
+ ],
+ "expect": {
+  "A": "FAIL:sum_eq-mismatch"
+ }
+}

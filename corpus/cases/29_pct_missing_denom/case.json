@@ -1,0 +1,22 @@
+{
+ "name": "29_pct_missing_denom",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "pct_of",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "denom_zero.v"
+   },
+   "expect": 10,
+   "of": {
+    "file": "gone.json",
+    "pointer": "x"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:denominator-missing"
+ }
+}

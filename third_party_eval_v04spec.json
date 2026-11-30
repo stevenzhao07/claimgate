@@ -1,0 +1,1064 @@
+{
+ "impl": "DeepSeek-V3 依 SPEC.md 盲写",
+ "cases": 45,
+ "hit": 27,
+ "score_pct": 60.0,
+ "misses": [
+  "03_bool_vs_int",
+  "14_sum_ok",
+  "15_sum_mismatch",
+  "17_count_where_ok",
+  "18_count_where_mismatch",
+  "19_count_where_nofield",
+  "20_count_where_gt",
+  "21_select_num_ok",
+  "22_select_miss",
+  "23_select_ambiguous",
+  "24_select_str_ok",
+  "25_select_object_fail",
+  "26_pct_ok",
+  "27_pct_mismatch",
+  "45_pct_rows_numerator",
+  "38_bad_agg",
+  "39_bad_where_op",
+  "42_empty_sum"
+ ],
+ "agree_ref_pct": 60.0,
+ "rows": [
+  {
+   "case": "01_eq_pass",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "02_eq_mismatch",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "03_bool_vs_int",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 0,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "04_str_vs_num",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "05_float_vs_int",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "06_gte_ok",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:gte-ok"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "gte-ok"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "gte-ok"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "07_gte_violated",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:gte-violated"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "gte-violated"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "gte-violated"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "08_lte_ok",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:lte-ok"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "lte-ok"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "lte-ok"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "09_approx_within",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "10_approx_beyond",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:beyond-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "11_approx_no_tol",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:not-numeric-or-no-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "not-numeric-or-no-tol"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "not-numeric-or-no-tol"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "12_exists_ok",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:resolved"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "resolved"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "resolved"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "13_exists_nopointer",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 3,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:nopointer"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "14_sum_ok",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 3,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:sum_eq-ok"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "sum_eq-ok"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "15_sum_mismatch",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 3,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:sum_eq-mismatch"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "sum_eq-mismatch"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "16_count_eq_ok",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:count_eq-ok"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "17_count_where_ok",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:count_where-ok"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "agg-not-numeric"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "count_where-ok"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "18_count_where_mismatch",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:count_where-mismatch"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "agg-not-numeric"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "count_where-mismatch"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "19_count_where_nofield",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:nofield"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "agg-not-numeric"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "nofield"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "20_count_where_gt",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:count_where-ok"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "agg-not-numeric"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "count_where-ok"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "21_select_num_ok",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "22_select_miss",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:select-miss"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "select-miss"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "23_select_ambiguous",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:select-ambiguous"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "select-ambiguous"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "24_select_str_ok",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "25_select_object_fail",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:compare-not-numeric"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "compare-not-numeric"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "26_pct_ok",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "not-numeric"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "27_pct_mismatch",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:beyond-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "not-numeric"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "28_pct_zero_denom",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 3,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:denominator-zero"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "denominator-zero"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "denominator-zero"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "45_pct_rows_numerator",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "not-numeric"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "29_pct_missing_denom",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 3,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:denominator-missing"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "denominator-missing"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "denominator-missing"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "30_delta_pos",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "31_delta_neg",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "32_delta_before_zero",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 3,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:before-zero"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "before-zero"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "before-zero"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "33_delta_before_missing",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 3,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:before-missing"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "before-missing"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "before-missing"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "34_delta_no_blocks",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:no-evidence"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "35_file_missing",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 3,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:missing"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "missing"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "missing"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "36_badjson",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 3,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:badjson"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "badjson"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "badjson"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "37_traversal",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 3,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:traversal"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "traversal"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "traversal"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "38_bad_agg",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 3,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:badagg"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "badagg"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "39_bad_where_op",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 1,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:badwhere"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "agg-not-numeric"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "badwhere"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "40_no_evidence_field",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:no-evidence"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "41_unknown_op",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 1,
+   "exit_ref": 1,
+   "expect": {
+    "A": "FAIL:unknown-op"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "unknown-op"
+    ]
+   },
+   "ref": {
+    "A": [
+     "FAIL",
+     "unknown-op"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "42_empty_sum",
+   "hit": "MISS",
+   "agree_ref": false,
+   "exit_ext": 0,
+   "exit_ref": 3,
+   "expect": {
+    "A": "SKIP:noaggdata"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "sum_eq-ok"
+    ]
+   },
+   "ref": {
+    "A": [
+     "SKIP",
+     "noaggdata"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "43_count_empty",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:count_eq-ok"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   },
+   "err": ""
+  },
+  {
+   "case": "44_mean",
+   "hit": "PASS",
+   "agree_ref": true,
+   "exit_ext": 0,
+   "exit_ref": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "ref": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "err": ""
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "name": "13_exists_nopointer",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "exists",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "totals.ghost"
+   },
+   "expect": null
+  }
+ ],
+ "expect": {
+  "A": "SKIP:nopointer"
+ }
+}

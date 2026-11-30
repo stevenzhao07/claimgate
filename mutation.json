@@ -1,0 +1,256 @@
+{
+ "mutants": 28,
+ "applied": 28,
+ "killed": 27,
+ "score_pct": 96.4,
+ "rows": [
+  {
+   "mutant": "M01 布尔当数字",
+   "status": "KILLED",
+   "by": [
+    "81_sum_with_bool_inside",
+    "82_sum_only_bools"
+   ],
+   "n": 2
+  },
+  {
+   "mutant": "M02 去掉布尔/数字区分",
+   "status": "SURVIVED",
+   "by": [],
+   "n": 0
+  },
+  {
+   "mutant": "M03 select 默认容差 0.001→0.01",
+   "status": "KILLED",
+   "by": [
+    "78_select_tol_band"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M04 pct 默认容差 0.002→0.02",
+   "status": "KILLED",
+   "by": [
+    "79_pct_tol_band"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M05 count_where 不计数（强加 sum）",
+   "status": "KILLED",
+   "by": [
+    "17_count_where_ok",
+    "18_count_where_mismatch",
+    "20_count_where_gt",
+    "80_where_gte_equal"
+   ],
+   "n": 4
+  },
+  {
+   "mutant": "M06 pct 行集不当行数",
+   "status": "KILLED",
+   "by": [
+    "45_pct_rows_numerator"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M07 去掉 before-zero 检查",
+   "status": "KILLED",
+   "by": [
+    "32_delta_before_zero(异常)",
+    "退出码未按 3 返回(实测 1)"
+   ],
+   "n": 2
+  },
+  {
+   "mutant": "M08 去掉分母为零检查",
+   "status": "KILLED",
+   "by": [
+    "28_pct_zero_denom(异常)"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M09 放开路径穿越",
+   "status": "KILLED",
+   "by": [
+    "37_traversal(异常)"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M10 不校验 unknown-op",
+   "status": "KILLED",
+   "by": [
+    "41_unknown_op"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M11 不校验缺证据",
+   "status": "KILLED",
+   "by": [
+    "40_no_evidence_field"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M12 通配空集改成 not-found",
+   "status": "KILLED",
+   "by": [
+    "42_empty_sum",
+    "43_count_empty",
+    "47_wildcard_nokey",
+    "56_exists_empty_list"
+   ],
+   "n": 4
+  },
+  {
+   "mutant": "M13 不校验 select 多命中",
+   "status": "KILLED",
+   "by": [
+    "23_select_ambiguous",
+    "51_select_ambiguous"
+   ],
+   "n": 2
+  },
+  {
+   "mutant": "M14 不校验 select 不命中",
+   "status": "KILLED",
+   "by": [
+    "22_select_miss(异常)",
+    "52_select_miss(异常)"
+   ],
+   "n": 2
+  },
+  {
+   "mutant": "M15 不校验 pick 缺失",
+   "status": "KILLED",
+   "by": [
+    "53_select_pick_missing"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M16 不校验非法 where 算子",
+   "status": "KILLED",
+   "by": [
+    "39_bad_where_op(异常)"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M17 不校验筛字段全缺",
+   "status": "KILLED",
+   "by": [
+    "19_count_where_nofield"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M18 gte 严格化（>= 变 >）",
+   "status": "KILLED",
+   "by": [
+    "80_where_gte_equal"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M18b judge 里 gte 严格化",
+   "status": "KILLED",
+   "by": [
+    "80_where_gte_equal"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M26 布尔既当数字又不区分",
+   "status": "KILLED",
+   "by": [
+    "81_sum_with_bool_inside",
+    "82_sum_only_bools"
+   ],
+   "n": 2
+  },
+  {
+   "mutant": "M27 布尔完全等同数字（两处都放开）",
+   "status": "KILLED",
+   "by": [
+    "03_bool_vs_int",
+    "63_bool_vs_one",
+    "81_sum_with_bool_inside",
+    "82_sum_only_bools"
+   ],
+   "n": 4
+  },
+  {
+   "mutant": "M19 SKIP 返回 0（静默失败）",
+   "status": "KILLED",
+   "by": [
+    "退出码未按 3 返回(实测 0)"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M20 理由码改名（连字符→下划线）",
+   "status": "KILLED",
+   "by": [
+    "02_eq_mismatch",
+    "03_bool_vs_int",
+    "04_str_vs_num",
+    "63_bool_vs_one",
+    "64_str_vs_num",
+    "65_mixed_three"
+   ],
+   "n": 6
+  },
+  {
+   "mutant": "M21 空集求和不报 noaggdata",
+   "status": "KILLED",
+   "by": [
+    "42_empty_sum",
+    "47_wildcard_nokey",
+    "82_sum_only_bools"
+   ],
+   "n": 3
+  },
+  {
+   "mutant": "M22 不校验坏 JSON",
+   "status": "KILLED",
+   "by": [
+    "36_badjson(异常)",
+    "77_before_badjson(异常)"
+   ],
+   "n": 2
+  },
+  {
+   "mutant": "M23 不校验 nopointer",
+   "status": "KILLED",
+   "by": [
+    "13_exists_nopointer",
+    "65_mixed_three",
+    "76_after_nopointer"
+   ],
+   "n": 3
+  },
+  {
+   "mutant": "M24 count_eq 用 >= 比较",
+   "status": "KILLED",
+   "by": [
+    "15_sum_mismatch"
+   ],
+   "n": 1
+  },
+  {
+   "mutant": "M25 聚合数越界（空列表 sum 返回 0）",
+   "status": "KILLED",
+   "by": [
+    "42_empty_sum",
+    "47_wildcard_nokey",
+    "82_sum_only_bools"
+   ],
+   "n": 3
+  }
+ ]
+}

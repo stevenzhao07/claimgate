@@ -1,0 +1,68 @@
+{
+ "when": "2026-12-01T06:46:38",
+ "env_ok": true,
+ "steps": [
+  {
+   "step": "01 语法与自测夹具",
+   "ok": true,
+   "exit": 0,
+   "missing": []
+  },
+  {
+   "step": "02 三层一致（人工期望/Python/Node）",
+   "ok": true,
+   "exit": 0,
+   "missing": []
+  },
+  {
+   "step": "03 语料摘要逐文件复算",
+   "ok": true,
+   "exit": 0,
+   "missing": []
+  },
+  {
+   "step": "04 语料 4 主张自封条",
+   "ok": true,
+   "exit": 0,
+   "missing": []
+  },
+  {
+   "step": "05 覆盖矩阵（算子/理由码）",
+   "ok": true,
+   "exit": 0,
+   "missing": []
+  },
+  {
+   "step": "06 规范覆盖（理由码无缺）",
+   "ok": true,
+   "exit": 0,
+   "missing": []
+  },
+  {
+   "step": "07 规范示例与实现一致",
+   "ok": true,
+   "exit": 0,
+   "missing": []
+  },
+  {
+   "step": "08 差分模糊（Python vs Node）",
+   "ok": true,
+   "exit": 0,
+   "missing": []
+  },
+  {
+   "step": "09 攻击面（路径/编码/并发）",
+   "ok": true,
+   "exit": 0,
+   "missing": []
+  },
+  {
+   "step": "10 变异测试（语料抓错强度）",
+   "ok": true,
+   "exit": 1,
+   "missing": []
+  }
+ ],
+ "passed": 10,
+ "total": 10
+}

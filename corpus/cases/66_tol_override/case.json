@@ -1,0 +1,20 @@
+{
+ "name": "66_tol_override",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "approx_rel",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "nums[*]",
+    "aggregate": "sum"
+   },
+   "expect": 6.5,
+   "tol": 0.1
+  }
+ ],
+ "expect": {
+  "A": "PASS:within-tol"
+ }
+}

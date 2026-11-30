@@ -1,0 +1,22 @@
+{
+ "name": "52_select_miss",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "select",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 1,
+   "select": {
+    "field": "full",
+    "value": "zz"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:select-miss"
+ }
+}

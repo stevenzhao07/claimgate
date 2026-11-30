@@ -1,0 +1,22 @@
+{
+ "name": "76_after_nopointer",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "delta_pct",
+   "expect": 10,
+   "before": {
+    "file": "ev.json",
+    "pointer": "totals.stars"
+   },
+   "after": {
+    "file": "ev.json",
+    "pointer": "nope"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:after-nopointer"
+ }
+}

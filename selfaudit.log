@@ -1,0 +1,25 @@
+claimgate/0.1.0  主张 10 条  总判定 PASS
+--------------------------------------------------------------------------------------------
+  PASS C1     count_eq-ok        复算=268                    声称=268
+       └ 本次采集覆盖 268 个仓
+  PASS C2     eq-match           复算=173                    声称=173
+       └ stars 合计 173
+  PASS C3     eq-match           复算=12                     声称=12
+       └ forks 合计 12
+  PASS C4     eq-match           复算=3064                   声称=3064
+       └ 14 天 views 3,064
+  PASS C5     eq-match           复算=71540                  声称=71540
+       └ 14 天 clones 71,540
+  PASS C6     eq-match           复算=92                     声称=92
+       └ Zenodo views 92
+  PASS C7     eq-match           复算=18                     声称=18
+       └ Zenodo downloads 18
+  PASS C8     sum_eq-ok          复算=71540                  声称=71540
+       └ clones 总数等于逐仓 clones 之和
+  PASS C9     sum_eq-ok          复算=173                    声称=173
+       └ stars 总数等于逐仓 stars 之和
+  PASS C10    sum_eq-ok          复算=3064                   声称=3064
+       └ views 总数等于逐仓 views 之和
+--------------------------------------------------------------------------------------------
+  PASS 10 / FAIL 0 / SKIP 0
+  已封条：receipt_selfaudit_20261130.json

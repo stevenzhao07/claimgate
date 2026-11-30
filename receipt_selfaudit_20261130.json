@@ -1,0 +1,97 @@
+{
+ "tool": "claimgate/0.2.0",
+ "claims_file": "claims_selfaudit_20261130.json",
+ "claims_sha256": "sha256:e41a569554bed5402cdfaf87236150096d7e378c949504ab70da29641789825f",
+ "evidence_sha256": {
+  "data/snapshot.json": "sha256:5288df7189ffb0cbeaab15ca36e4fc5f2013b4b61616929776f926d52dfbd1d2"
+ },
+ "verdict": "PASS",
+ "counts": {
+  "PASS": 10,
+  "FAIL": 0,
+  "SKIP": 0
+ },
+ "verdicts": [
+  {
+   "id": "C1",
+   "statement": "本次采集覆盖 268 个仓",
+   "verdict": "PASS",
+   "reason": "count_eq-ok",
+   "recomputed": 268,
+   "expect": 268
+  },
+  {
+   "id": "C2",
+   "statement": "stars 合计 173",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 173,
+   "expect": 173
+  },
+  {
+   "id": "C3",
+   "statement": "forks 合计 12",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 12,
+   "expect": 12
+  },
+  {
+   "id": "C4",
+   "statement": "14 天 views 3,064",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 3064,
+   "expect": 3064
+  },
+  {
+   "id": "C5",
+   "statement": "14 天 clones 71,540",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 71540,
+   "expect": 71540
+  },
+  {
+   "id": "C6",
+   "statement": "Zenodo views 92",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 92,
+   "expect": 92
+  },
+  {
+   "id": "C7",
+   "statement": "Zenodo downloads 18",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 18,
+   "expect": 18
+  },
+  {
+   "id": "C8",
+   "statement": "clones 总数等于逐仓 clones 之和",
+   "verdict": "PASS",
+   "reason": "sum_eq-ok",
+   "recomputed": 71540,
+   "expect": 71540
+  },
+  {
+   "id": "C9",
+   "statement": "stars 总数等于逐仓 stars 之和",
+   "verdict": "PASS",
+   "reason": "sum_eq-ok",
+   "recomputed": 173,
+   "expect": 173
+  },
+  {
+   "id": "C10",
+   "statement": "views 总数等于逐仓 views 之和",
+   "verdict": "PASS",
+   "reason": "sum_eq-ok",
+   "recomputed": 3064,
+   "expect": 3064
+  }
+ ],
+ "receipt_sha256": "sha256:6f95475ef5247e3d15934abf1d4440575adc3a4dcb728a7983bcbc875bea0590"
+}

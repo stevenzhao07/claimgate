@@ -1,0 +1,23 @@
+{
+ "name": "19_count_where_nofield",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "count_where",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 0,
+   "where": {
+    "field": "ghost",
+    "op": "eq",
+    "value": 1
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:nofield"
+ }
+}

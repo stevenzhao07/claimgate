@@ -1,0 +1,19 @@
+{
+ "name": "82_sum_only_bools",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "sum_eq",
+   "expect": 0,
+   "evidence": {
+    "file": "boolonly.json",
+    "pointer": "stack[*].v",
+    "aggregate": "sum"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:noaggdata"
+ }
+}

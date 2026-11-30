@@ -1,0 +1,7 @@
+声称：vectors=143 checks=146 digest=sha256:4ea44dc07125a6f…  files=72
+复算：files_ok=72/72 缺=0 哈希不符=0
+复算：逐文件 vectors 合计=143 checks 合计=146
+复算：按对方定义重算 digest=sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2
+      对方 digest           =sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2
+      digest 一致：True
+已生成 claims_aer1_20261130.json

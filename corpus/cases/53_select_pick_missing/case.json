@@ -1,0 +1,23 @@
+{
+ "name": "53_select_pick_missing",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "select",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 1,
+   "select": {
+    "field": "full",
+    "value": "z/uibc-core",
+    "pick": "nope"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:pick-missing"
+ }
+}

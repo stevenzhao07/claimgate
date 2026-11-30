@@ -1,0 +1,26 @@
+{
+ "name": "32_delta_before_zero",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "delta_pct",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "denom_zero.v"
+   },
+   "expect": 100,
+   "before": {
+    "file": "ev.json",
+    "pointer": "denom_zero.v"
+   },
+   "after": {
+    "file": "a.json",
+    "pointer": "p.clones"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:before-zero"
+ }
+}

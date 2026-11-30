@@ -1,0 +1,22 @@
+{
+ "name": "70_delta_before_missing",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "delta_pct",
+   "expect": 10,
+   "before": {
+    "file": "gone.json",
+    "pointer": "v"
+   },
+   "after": {
+    "file": "ev.json",
+    "pointer": "totals.stars"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:before-missing"
+ }
+}

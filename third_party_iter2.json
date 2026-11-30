@@ -1,0 +1,711 @@
+{
+ "rounds": [
+  {
+   "round": 5,
+   "hit": 29,
+   "feedback": "- 05_float_vs_int：期望 PASS:eq-match，你的输出 FAIL:eq-mismatch\n- 14_sum_ok：期望 PASS:sum_eq-ok，你的输出 SKIP:nopointer\n- 15_sum_mismatch：期望 FAIL:sum_eq-mismatch，你的输出 SKIP:nopointer\n- 17_count_where_ok：期望 PASS:count_where-ok，你的输出 FAIL:count_where-mismatch\n- 18_count_where_mismatch：期望 FAIL:count_where-mismatch，你的输出 PASS:count_where-ok\n- 19_count_where_nofield：期望 SKIP:nofield，你的输出 FAIL:count_where-mismatch\n- 20_count_where_gt：期望 PASS:count_where-ok，你的输出 FAIL:count_where-mismatch\n- 21_select_num_ok：期望 PASS:within-tol，你的输出 FAIL:no-evidence\n- 22_select_miss：期望 SKIP:select-miss，你的输出 FAIL:no-evidence\n- 23_select_ambiguous：期望 SKIP:select-ambiguous，你的输出 FAIL:no-evidence\n- 24_select_str_ok：期望 PASS:eq-match，你的输出 FAIL:no-evidence\n- 25_select_object_fail：期望 FAIL:compare-not-numeric，你的输出 FAIL:no-evidence\n- 26_pct_ok：期望 PASS:within-tol，你的输出 SKIP:denominator-nopointer\n- 27_pct_mismatch：期望 FAIL:beyond-tol，你的输出 SKIP:denominator-nopointer\n- 45_pct_rows_numerator：期望 PASS:within-tol，你的输出 FAIL:beyond-tol\n- 39_bad_where_op：期望 SKIP:badwhere，你的输出 FAIL:count_where-mismatch",
+   "score_pct": 64.4
+  },
+  {
+   "round": 6,
+   "hit": 29,
+   "score_pct": 64.4,
+   "misses": [
+    "03_bool_vs_int",
+    "14_sum_ok",
+    "15_sum_mismatch",
+    "17_count_where_ok",
+    "18_count_where_mismatch",
+    "19_count_where_nofield",
+    "20_count_where_gt",
+    "21_select_num_ok",
+    "22_select_miss",
+    "23_select_ambiguous",
+    "24_select_str_ok",
+    "25_select_object_fail",
+    "26_pct_ok",
+    "27_pct_mismatch",
+    "45_pct_rows_numerator",
+    "39_bad_where_op"
+   ],
+   "feedback": "- 03_bool_vs_int：期望 FAIL:eq-mismatch，你的输出 PASS:eq-match\n- 14_sum_ok：期望 PASS:sum_eq-ok，你的输出 SKIP:nopointer\n- 15_sum_mismatch：期望 FAIL:sum_eq-mismatch，你的输出 SKIP:nopointer\n- 17_count_where_ok：期望 PASS:count_where-ok，你的输出 FAIL:count_where-mismatch\n- 18_count_where_mismatch：期望 FAIL:count_where-mismatch，你的输出 PASS:count_where-ok\n- 19_count_where_nofield：期望 SKIP:nofield，你的输出 FAIL:count_where-mismatch\n- 20_count_where_gt：期望 PASS:count_where-ok，你的输出 FAIL:count_where-mismatch\n- 21_select_num_ok：期望 PASS:within-tol，你的输出 FAIL:no-evidence\n- 22_select_miss：期望 SKIP:select-miss，你的输出 FAIL:no-evidence\n- 23_select_ambiguous：期望 SKIP:select-ambiguous，你的输出 FAIL:no-evidence\n- 24_select_str_ok：期望 PASS:eq-match，你的输出 FAIL:no-evidence\n- 25_select_object_fail：期望 FAIL:compare-not-numeric，你的输出 FAIL:no-evidence\n- 26_pct_ok：期望 PASS:within-tol，你的输出 SKIP:denominator-nopointer\n- 27_pct_mismatch：期望 FAIL:beyond-tol，你的输出 SKIP:denominator-nopointer\n- 45_pct_rows_numerator：期望 PASS:within-tol，你的输出 FAIL:beyond-tol\n- 39_bad_where_op：期望 SKIP:badwhere，你的输出 FAIL:count_where-mismatch"
+  }
+ ],
+ "rows_last": [
+  {
+   "case": "01_eq_pass",
+   "hit": true,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "02_eq_mismatch",
+   "hit": true,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "03_bool_vs_int",
+   "hit": false,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "04_str_vs_num",
+   "hit": true,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "05_float_vs_int",
+   "hit": true,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "06_gte_ok",
+   "hit": true,
+   "expect": {
+    "A": "PASS:gte-ok"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "gte-ok"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "07_gte_violated",
+   "hit": true,
+   "expect": {
+    "A": "FAIL:gte-violated"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "gte-violated"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "08_lte_ok",
+   "hit": true,
+   "expect": {
+    "A": "PASS:lte-ok"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "lte-ok"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "09_approx_within",
+   "hit": true,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "10_approx_beyond",
+   "hit": true,
+   "expect": {
+    "A": "FAIL:beyond-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "11_approx_no_tol",
+   "hit": true,
+   "expect": {
+    "A": "FAIL:not-numeric-or-no-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "not-numeric-or-no-tol"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "12_exists_ok",
+   "hit": true,
+   "expect": {
+    "A": "PASS:resolved"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "resolved"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "13_exists_nopointer",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:nopointer"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "14_sum_ok",
+   "hit": false,
+   "expect": {
+    "A": "PASS:sum_eq-ok"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "15_sum_mismatch",
+   "hit": false,
+   "expect": {
+    "A": "FAIL:sum_eq-mismatch"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "16_count_eq_ok",
+   "hit": true,
+   "expect": {
+    "A": "PASS:count_eq-ok"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "17_count_where_ok",
+   "hit": false,
+   "expect": {
+    "A": "PASS:count_where-ok"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "count_where-mismatch"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "18_count_where_mismatch",
+   "hit": false,
+   "expect": {
+    "A": "FAIL:count_where-mismatch"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "count_where-ok"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "19_count_where_nofield",
+   "hit": false,
+   "expect": {
+    "A": "SKIP:nofield"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "count_where-mismatch"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "20_count_where_gt",
+   "hit": false,
+   "expect": {
+    "A": "PASS:count_where-ok"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "count_where-mismatch"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "21_select_num_ok",
+   "hit": false,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "22_select_miss",
+   "hit": false,
+   "expect": {
+    "A": "SKIP:select-miss"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "23_select_ambiguous",
+   "hit": false,
+   "expect": {
+    "A": "SKIP:select-ambiguous"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "24_select_str_ok",
+   "hit": false,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "25_select_object_fail",
+   "hit": false,
+   "expect": {
+    "A": "FAIL:compare-not-numeric"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "26_pct_ok",
+   "hit": false,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "denominator-nopointer"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "27_pct_mismatch",
+   "hit": false,
+   "expect": {
+    "A": "FAIL:beyond-tol"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "denominator-nopointer"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "28_pct_zero_denom",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:denominator-zero"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "denominator-zero"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "45_pct_rows_numerator",
+   "hit": false,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "29_pct_missing_denom",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:denominator-missing"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "denominator-missing"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "30_delta_pos",
+   "hit": true,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "31_delta_neg",
+   "hit": true,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "32_delta_before_zero",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:before-zero"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "before-zero"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "33_delta_before_missing",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:before-missing"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "before-missing"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "34_delta_no_blocks",
+   "hit": true,
+   "expect": {
+    "A": "FAIL:no-evidence"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "35_file_missing",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:missing"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "missing"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "36_badjson",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:badjson"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "badjson"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "37_traversal",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:traversal"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "traversal"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "38_bad_agg",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:badagg"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "badagg"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "39_bad_where_op",
+   "hit": false,
+   "expect": {
+    "A": "SKIP:badwhere"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "count_where-mismatch"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "40_no_evidence_field",
+   "hit": true,
+   "expect": {
+    "A": "FAIL:no-evidence"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "41_unknown_op",
+   "hit": true,
+   "expect": {
+    "A": "FAIL:unknown-op"
+   },
+   "ext": {
+    "A": [
+     "FAIL",
+     "unknown-op"
+    ]
+   },
+   "exit": 1,
+   "err": ""
+  },
+  {
+   "case": "42_empty_sum",
+   "hit": true,
+   "expect": {
+    "A": "SKIP:noaggdata"
+   },
+   "ext": {
+    "A": [
+     "SKIP",
+     "noaggdata"
+    ]
+   },
+   "exit": 3,
+   "err": ""
+  },
+  {
+   "case": "43_count_empty",
+   "hit": true,
+   "expect": {
+    "A": "PASS:count_eq-ok"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  },
+  {
+   "case": "44_mean",
+   "hit": true,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "ext": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "exit": 0,
+   "err": ""
+  }
+ ]
+}

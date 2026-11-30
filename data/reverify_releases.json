@@ -1,0 +1,102 @@
+{
+ "repo": {
+  "full": "2akouwu/reverify",
+  "stars": 1358,
+  "forks": 265,
+  "created": "2026-08-31",
+  "first_tag_at": "2026-09-02T14:15:02Z"
+ },
+ "releases": [
+  {
+   "tag": "v0.1.0",
+   "date": "2026-09-02",
+   "published_at": "2026-09-02T14:15:02Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-09-02",
+   "published_at": "2026-09-02T15:46:57Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-09-02",
+   "published_at": "2026-09-02T16:16:25Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.4.0",
+   "date": "2026-09-03",
+   "published_at": "2026-09-03T10:14:46Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.4.1",
+   "date": "2026-09-03",
+   "published_at": "2026-09-03T10:57:15Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.4.2",
+   "date": "2026-09-03",
+   "published_at": "2026-09-03T14:31:40Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.5.0",
+   "date": "2026-09-03",
+   "published_at": "2026-09-03T15:21:32Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.6.0",
+   "date": "2026-09-03",
+   "published_at": "2026-09-03T16:31:04Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.7.0",
+   "date": "2026-09-03",
+   "published_at": "2026-09-03T17:01:28Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.7.1",
+   "date": "2026-09-03",
+   "published_at": "2026-09-03T17:08:27Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.8.0",
+   "date": "2026-09-03",
+   "published_at": "2026-09-03T17:43:08Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.9.0",
+   "date": "2026-09-04",
+   "published_at": "2026-09-04T05:02:19Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.9.1",
+   "date": "2026-09-04",
+   "published_at": "2026-09-04T11:35:32Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.10.0",
+   "date": "2026-09-04",
+   "published_at": "2026-09-04T13:03:02Z",
+   "within_53h": true
+  },
+  {
+   "tag": "v0.11.0",
+   "date": "2026-09-04",
+   "published_at": "2026-09-04T18:13:34Z",
+   "within_53h": true
+  }
+ ],
+ "releases_total": 15
+}

@@ -1,0 +1,352 @@
+{
+ "ref": {
+  "C01": [
+   "PASS",
+   "sum_eq-ok"
+  ],
+  "C02": [
+   "PASS",
+   "count_where-ok"
+  ],
+  "C03": [
+   "PASS",
+   "within-tol"
+  ],
+  "C04": [
+   "SKIP",
+   "select-miss"
+  ],
+  "C05": [
+   "PASS",
+   "within-tol"
+  ],
+  "C06": [
+   "FAIL",
+   "eq-mismatch"
+  ],
+  "C07": [
+   "SKIP",
+   "badwhere"
+  ],
+  "C08": [
+   "SKIP",
+   "noaggdata"
+  ],
+  "C09": [
+   "PASS",
+   "within-tol"
+  ],
+  "C10": [
+   "FAIL",
+   "eq-mismatch"
+  ],
+  "C11": [
+   "SKIP",
+   "traversal"
+  ],
+  "C12": [
+   "SKIP",
+   "nopointer"
+  ]
+ },
+ "my_errors": [
+  [
+   "C09",
+   [
+    "SKIP",
+    "before-zero"
+   ],
+   [
+    "PASS",
+    "within-tol"
+   ]
+  ]
+ ],
+ "models": [
+  {
+   "model": "deepseek-ai/DeepSeek-V3",
+   "hit": 10,
+   "score_pct": 83.3,
+   "got": {
+    "C01": [
+     "PASS",
+     "sum_eq-ok"
+    ],
+    "C02": [
+     "PASS",
+     "count_where-ok"
+    ],
+    "C03": [
+     "PASS",
+     "within-tol"
+    ],
+    "C04": [
+     "SKIP",
+     "select-miss"
+    ],
+    "C05": [
+     "PASS",
+     "within-tol"
+    ],
+    "C06": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C07": [
+     "SKIP",
+     "badwhere"
+    ],
+    "C08": [
+     "SKIP",
+     "noaggdata"
+    ],
+    "C09": [
+     "SKIP",
+     "before-zero"
+    ],
+    "C10": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C11": [
+     "SKIP",
+     "missing"
+    ],
+    "C12": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "raw_tail": "C01 PASS sum_eq-ok\nC02 PASS count_where-ok\nC03 PASS within-tol\nC04 SKIP select-miss\nC05 PASS within-tol\nC06 FAIL eq-mismatch\nC07 SKIP badwhere\nC08 SKIP noaggdata\nC09 SKIP before-zero\nC10 FAIL eq-mismatch\nC11 SKIP missing\nC12 FAIL no-evidence",
+   "hit_calibrated": 9
+  },
+  {
+   "model": "deepseek-ai/DeepSeek-V3.2",
+   "hit": 10,
+   "score_pct": 83.3,
+   "got": {
+    "C01": [
+     "PASS",
+     "sum_eq-ok"
+    ],
+    "C02": [
+     "PASS",
+     "count_where-ok"
+    ],
+    "C03": [
+     "PASS",
+     "within-tol"
+    ],
+    "C04": [
+     "SKIP",
+     "select-miss"
+    ],
+    "C05": [
+     "PASS",
+     "within-tol"
+    ],
+    "C06": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C07": [
+     "SKIP",
+     "badwhere"
+    ],
+    "C08": [
+     "SKIP",
+     "noaggdata"
+    ],
+    "C09": [
+     "SKIP",
+     "before-zero"
+    ],
+    "C10": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C11": [
+     "SKIP",
+     "missing"
+    ],
+    "C12": [
+     "PASS",
+     "resolved"
+    ]
+   },
+   "raw_tail": "C01 PASS sum_eq-ok\nC02 PASS count_where-ok\nC03 PASS within-tol\nC04 SKIP select-miss\nC05 PASS within-tol\nC06 FAIL eq-mismatch\nC07 SKIP badwhere\nC08 SKIP noaggdata\nC09 SKIP before-zero\nC10 FAIL eq-mismatch\nC11 SKIP missing\nC12 PASS resolved",
+   "hit_calibrated": 9
+  },
+  {
+   "model": "Qwen/Qwen3.8-27B",
+   "hit": 11,
+   "score_pct": 91.7,
+   "got": {
+    "C01": [
+     "PASS",
+     "sum_eq-ok"
+    ],
+    "C02": [
+     "PASS",
+     "count_where-ok"
+    ],
+    "C03": [
+     "PASS",
+     "within-tol"
+    ],
+    "C04": [
+     "SKIP",
+     "select-miss"
+    ],
+    "C05": [
+     "PASS",
+     "within-tol"
+    ],
+    "C06": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C07": [
+     "SKIP",
+     "badwhere"
+    ],
+    "C08": [
+     "SKIP",
+     "noaggdata"
+    ],
+    "C09": [
+     "PASS",
+     "within-tol"
+    ],
+    "C10": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C11": [
+     "SKIP",
+     "traversal"
+    ],
+    "C12": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "raw_tail": "\n\nC01 PASS sum_eq-ok\nC02 PASS count_where-ok\nC03 PASS within-tol\nC04 SKIP select-miss\nC05 PASS within-tol\nC06 FAIL eq-mismatch\nC07 SKIP badwhere\nC08 SKIP noaggdata\nC09 PASS within-tol\nC10 FAIL eq-mismatch\nC11 SKIP traversal\nC12 SKIP nopointer",
+   "hit_calibrated": 12
+  },
+  {
+   "model": "zai-org/GLM-5.3",
+   "hit": 11,
+   "score_pct": 91.7,
+   "got": {
+    "C01": [
+     "PASS",
+     "sum_eq-ok"
+    ],
+    "C02": [
+     "PASS",
+     "count_where-ok"
+    ],
+    "C03": [
+     "PASS",
+     "within-tol"
+    ],
+    "C04": [
+     "SKIP",
+     "select-miss"
+    ],
+    "C05": [
+     "PASS",
+     "within-tol"
+    ],
+    "C06": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C07": [
+     "SKIP",
+     "badwhere"
+    ],
+    "C08": [
+     "SKIP",
+     "noaggdata"
+    ],
+    "C09": [
+     "PASS",
+     "within-tol"
+    ],
+    "C10": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C11": [
+     "SKIP",
+     "traversal"
+    ],
+    "C12": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "raw_tail": "C01 PASS sum_eq-ok\nC02 PASS count_where-ok\nC03 PASS within-tol\nC04 SKIP select-miss\nC05 PASS within-tol\nC06 FAIL eq-mismatch\nC07 SKIP badwhere\nC08 SKIP noaggdata\nC09 PASS within-tol\nC10 FAIL eq-mismatch\nC11 SKIP traversal\nC12 SKIP nopointer",
+   "hit_calibrated": 12
+  },
+  {
+   "model": "moonshotai/Kimi-K2.7-Code",
+   "hit": 11,
+   "score_pct": 91.7,
+   "got": {
+    "C01": [
+     "PASS",
+     "sum_eq-ok"
+    ],
+    "C02": [
+     "PASS",
+     "count_where-ok"
+    ],
+    "C03": [
+     "PASS",
+     "within-tol"
+    ],
+    "C04": [
+     "SKIP",
+     "select-miss"
+    ],
+    "C05": [
+     "PASS",
+     "within-tol"
+    ],
+    "C06": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C07": [
+     "SKIP",
+     "badwhere"
+    ],
+    "C08": [
+     "SKIP",
+     "noaggdata"
+    ],
+    "C09": [
+     "PASS",
+     "within-tol"
+    ],
+    "C10": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C11": [
+     "SKIP",
+     "traversal"
+    ],
+    "C12": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "raw_tail": "C01 PASS sum_eq-ok\nC02 PASS count_where-ok\nC03 PASS within-tol\nC04 SKIP select-miss\nC05 PASS within-tol\nC06 FAIL eq-mismatch\nC07 SKIP badwhere\nC08 SKIP noaggdata\nC09 PASS within-tol\nC10 FAIL eq-mismatch\nC11 SKIP traversal\nC12 SKIP nopointer",
+   "hit_calibrated": 12
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "name": "79_pct_tol_band",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "pct_of",
+   "expect": 100,
+   "evidence": {
+    "file": "pcttol.json",
+    "pointer": "a.v"
+   },
+   "of": {
+    "file": "pcttol.json",
+    "pointer": "b.w",
+    "aggregate": "sum"
+   }
+  }
+ ],
+ "expect": {
+  "A": "FAIL:beyond-tol"
+ }
+}

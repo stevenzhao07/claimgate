@@ -1,0 +1,20 @@
+{
+ "name": "49_agg_min",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "approx_rel",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "nums[*]",
+    "aggregate": "min"
+   },
+   "expect": 1,
+   "tol": 0.01
+  }
+ ],
+ "expect": {
+  "A": "PASS:within-tol"
+ }
+}

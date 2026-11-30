@@ -1,0 +1,17 @@
+{
+ "claimed": {
+  "vector_count": 143,
+  "check_count": 146,
+  "evaluated_set_digest": "sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2"
+ },
+ "recomputed": {
+  "file_sum_vectors": 143,
+  "file_sum_checks": 146,
+  "files_ok": 72,
+  "files_total": 72,
+  "digest": "sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2",
+  "digest_match": true,
+  "missing": [],
+  "badhash": []
+ }
+}

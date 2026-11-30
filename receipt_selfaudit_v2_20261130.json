@@ -1,0 +1,129 @@
+{
+ "tool": "claimgate/0.2.0",
+ "claims_file": "claims_selfaudit_v2_20261130.json",
+ "claims_sha256": "sha256:0fb49fc145bd797aec567f3fb47bb8b2c2e2c2be3935b44271a49aafcf8a2b93",
+ "evidence_sha256": {
+  "data/snapshot.json": "sha256:5288df7189ffb0cbeaab15ca36e4fc5f2013b4b61616929776f926d52dfbd1d2"
+ },
+ "verdict": "SKIP",
+ "counts": {
+  "PASS": 13,
+  "FAIL": 0,
+  "SKIP": 1
+ },
+ "verdicts": [
+  {
+   "id": "C1",
+   "statement": "覆盖 268 个仓",
+   "verdict": "PASS",
+   "reason": "count_eq-ok",
+   "recomputed": 268,
+   "expect": 268
+  },
+  {
+   "id": "C2",
+   "statement": "stars 合计 173",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 173,
+   "expect": 173
+  },
+  {
+   "id": "C3",
+   "statement": "forks 合计 12",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 12,
+   "expect": 12
+  },
+  {
+   "id": "C4",
+   "statement": "14 天 views 3,064",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 3064,
+   "expect": 3064
+  },
+  {
+   "id": "C5",
+   "statement": "14 天 clones 71,540",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 71540,
+   "expect": 71540
+  },
+  {
+   "id": "C6",
+   "statement": "Zenodo views 92",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 92,
+   "expect": 92
+  },
+  {
+   "id": "C7",
+   "statement": "Zenodo downloads 18",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 18,
+   "expect": 18
+  },
+  {
+   "id": "C8",
+   "statement": "clones 总数等于逐仓之和",
+   "verdict": "PASS",
+   "reason": "sum_eq-ok",
+   "recomputed": 71540,
+   "expect": 71540
+  },
+  {
+   "id": "C9",
+   "statement": "stars 总数等于逐仓之和",
+   "verdict": "PASS",
+   "reason": "sum_eq-ok",
+   "recomputed": 173,
+   "expect": 173
+  },
+  {
+   "id": "C10",
+   "statement": "views 总数等于逐仓之和",
+   "verdict": "PASS",
+   "reason": "sum_eq-ok",
+   "recomputed": 3064,
+   "expect": 3064
+  },
+  {
+   "id": "C11",
+   "statement": "202/268 仓有克隆（v0.2 新增 count_where）",
+   "verdict": "PASS",
+   "reason": "count_where-ok",
+   "recomputed": 202,
+   "expect": 202
+  },
+  {
+   "id": "C12",
+   "statement": "uibc-core 占全站克隆 60%（v0.2 新增 pct_of）",
+   "verdict": "PASS",
+   "reason": "within-tol",
+   "recomputed": 60.07268660889014,
+   "expect": 60.0
+  },
+  {
+   "id": "C13",
+   "statement": "53 个仓克隆 ≥100（v0.2 新增 count_where）",
+   "verdict": "PASS",
+   "reason": "count_where-ok",
+   "recomputed": 53,
+   "expect": 53
+  },
+  {
+   "id": "C14",
+   "statement": "uibc-core 克隆 +89.1%（22,727→42,976）——前值快照不在本机，应判 SKIP",
+   "verdict": "SKIP",
+   "reason": "before-missing",
+   "recomputed": null,
+   "expect": 89.1
+  }
+ ],
+ "receipt_sha256": "sha256:3bb84317bb54d5453262e839d61fe59fd09b72f86efdccaf1f3889af9a129110"
+}

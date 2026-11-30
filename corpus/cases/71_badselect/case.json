@@ -1,0 +1,21 @@
+{
+ "name": "71_badselect",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "select",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 1,
+   "select": {
+    "field": "full"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:badselect"
+ }
+}

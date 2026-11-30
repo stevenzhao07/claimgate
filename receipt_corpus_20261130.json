@@ -1,0 +1,49 @@
+{
+ "tool": "claimgate/0.2.0",
+ "claims_file": "claims_corpus_20261130.json",
+ "claims_sha256": "sha256:b0642dc07bf8b4e7b28106e1db5c408954e7c74c5c3e888afe1617142b014766",
+ "evidence_sha256": {
+  "corpus/verify_recompute.json": "sha256:776d50bb8b7bc3947012f593728ae9fe7ce4a84c17b4310ec3e0f74f77723785"
+ },
+ "verdict": "PASS",
+ "counts": {
+  "PASS": 4,
+  "FAIL": 0,
+  "SKIP": 0
+ },
+ "verdicts": [
+  {
+   "id": "K1",
+   "statement": "语料用例数 82",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 82,
+   "expect": 82
+  },
+  {
+   "id": "K2",
+   "statement": "语料文件数 182",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 182,
+   "expect": 182
+  },
+  {
+   "id": "K3",
+   "statement": "逐文件 sha256 与索引一致",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": true,
+   "expect": true
+  },
+  {
+   "id": "K4",
+   "statement": "按索引自述算法可复现 corpus_digest",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": true,
+   "expect": true
+  }
+ ],
+ "receipt_sha256": "sha256:3828da19aa5e025dec88c8008dde2a1211e452116ae42677f29323efbcdba118"
+}

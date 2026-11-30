@@ -1,0 +1,12 @@
+[
+ {
+  "model": "Qwen/Qwen3.8-27B",
+  "short": "Qwen3.8-27B",
+  "error": "HTTPSConnectionPool(host='api.siliconflow.cn', port=443): Read timed out. (read timeout=300)"
+ },
+ {
+  "model": "zai-org/GLM-5.3",
+  "short": "GLM-5.3",
+  "error": "HTTPSConnectionPool(host='api.siliconflow.cn', port=443): Read timed out. (read timeout=300)"
+ }
+]

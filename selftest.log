@@ -1,0 +1,18 @@
+  PASS T1 全 PASS            exit=0 期望=0 原因=None
+  PASS T2 证据文件缺失            exit=3 期望=3 原因=missing
+  PASS T3 指针不存在             exit=3 期望=3 原因=nopointer
+  PASS T4 bool 冒充 1         exit=1 期望=1 原因=eq-mismatch
+  PASS T5 字符串冒充数字           exit=1 期望=1 原因=eq-mismatch
+  PASS T6 数值不符              exit=1 期望=1 原因=eq-mismatch
+  PASS T7 无 evidence 字段     exit=1 期望=1 原因=no-evidence
+  PASS T8 路径穿越              exit=3 期望=3 原因=traversal
+  XX   T9 聚合无数据             exit=3 期望=3 原因=noaggdata
+  PASS T10 容差越界             exit=1 期望=1 原因=beyond-tol
+  PASS T11 容差内              exit=0 期望=0 原因=None
+  PASS T12 存在性              exit=0 期望=0 原因=None
+  PASS T13 未知算子             exit=1 期望=1 原因=unknown-op
+  PASS T14 gte 违规           exit=1 期望=1 原因=gte-violated
+  PASS T15 封条+事后改证          改前=0(期望0) 改后=1(期望1)
+
+合计 14/15 按规格命中
+  未命中： ('T9 聚合无数据', 3, ['  SKIP A      nopointer          复算=None                   声称=0', '--------------------------------------------------------------------------------------------', '  PASS 0 / FAIL 0 / SKIP 1'])

@@ -1,0 +1,51 @@
+{
+ "seed": 20261130,
+ "cases": 862,
+ "agree": 862,
+ "divergences": 0,
+ "pass_coverage": 21.8,
+ "phases": {
+  "wild": {
+   "n": 400,
+   "dist": {
+    "SKIP": 364,
+    "FAIL": 35,
+    "PASS": 1
+   },
+   "div": 0,
+   "py_sec": 0.814,
+   "node_sec": 0.774
+  },
+  "guided": {
+   "n": 300,
+   "dist": {
+    "FAIL": 132,
+    "SKIP": 143,
+    "PASS": 25
+   },
+   "div": 0,
+   "py_sec": 0.536,
+   "node_sec": 0.471
+  },
+  "reverse": {
+   "n": 157,
+   "dist": {
+    "PASS": 157
+   },
+   "div": 0,
+   "py_sec": 0.341,
+   "node_sec": 0.31
+  },
+  "big": {
+   "n": 5,
+   "dist": {
+    "PASS": 5
+   },
+   "div": 0,
+   "py_sec": 2.728,
+   "node_sec": 2.017
+  }
+ },
+ "detail": [],
+ "err": ""
+}

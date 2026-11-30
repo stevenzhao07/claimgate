@@ -1,0 +1,23 @@
+{
+ "name": "78_select_tol_band",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "select",
+   "evidence": {
+    "file": "tol.json",
+    "pointer": "rows[*]"
+   },
+   "expect": 10.05,
+   "select": {
+    "field": "full",
+    "value": "a",
+    "pick": "v"
+   }
+  }
+ ],
+ "expect": {
+  "A": "FAIL:beyond-tol"
+ }
+}

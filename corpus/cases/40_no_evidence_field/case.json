@@ -1,0 +1,14 @@
+{
+ "name": "40_no_evidence_field",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "eq",
+   "expect": 173
+  }
+ ],
+ "expect": {
+  "A": "FAIL:no-evidence"
+ }
+}

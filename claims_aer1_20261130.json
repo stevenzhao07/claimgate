@@ -1,0 +1,46 @@
+{
+ "subject": "AER-1 公开语料主张（第三方）",
+ "note": "证据为本次独立下载并重算的结果；原始文件已留在 data/aer1/ 供他人重跑",
+ "claims": [
+  {
+   "id": "A1",
+   "statement": "语料向量数 143（对方自述）",
+   "op": "eq",
+   "evidence": {
+    "file": "data/aer1_recompute.json",
+    "pointer": "recomputed.file_sum_vectors"
+   },
+   "expect": 143
+  },
+  {
+   "id": "A2",
+   "statement": "语料检查数 146（对方自述）",
+   "op": "eq",
+   "evidence": {
+    "file": "data/aer1_recompute.json",
+    "pointer": "recomputed.file_sum_checks"
+   },
+   "expect": 146
+  },
+  {
+   "id": "A3",
+   "statement": "每个文件都在、且 sha256 与目录一致",
+   "op": "eq",
+   "evidence": {
+    "file": "data/aer1_recompute.json",
+    "pointer": "recomputed.files_ok"
+   },
+   "expect": 72
+  },
+  {
+   "id": "A4",
+   "statement": "按对方自述算法可独立复现 evaluated_set_digest（1=是）",
+   "op": "eq",
+   "evidence": {
+    "file": "data/aer1_recompute.json",
+    "pointer": "recomputed.digest_match"
+   },
+   "expect": true
+  }
+ ]
+}

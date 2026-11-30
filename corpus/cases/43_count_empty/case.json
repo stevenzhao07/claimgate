@@ -1,0 +1,19 @@
+{
+ "name": "43_count_empty",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "count_eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "empty[*]",
+    "aggregate": "count"
+   },
+   "expect": 0
+  }
+ ],
+ "expect": {
+  "A": "PASS:count_eq-ok"
+ }
+}

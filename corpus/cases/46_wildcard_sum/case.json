@@ -1,0 +1,19 @@
+{
+ "name": "46_wildcard_sum",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "sum_eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*].clones_14d",
+    "aggregate": "sum"
+   },
+   "expect": 71540
+  }
+ ],
+ "expect": {
+  "A": "PASS:sum_eq-ok"
+ }
+}

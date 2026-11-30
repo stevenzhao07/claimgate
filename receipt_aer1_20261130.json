@@ -1,0 +1,49 @@
+{
+ "tool": "claimgate/0.2.0",
+ "claims_file": "claims_aer1_20261130.json",
+ "claims_sha256": "sha256:0090049f17f719c1d0abc4589fe5c1c0ddc1fc66403d3445ee374b6a044d72a8",
+ "evidence_sha256": {
+  "data/aer1_recompute.json": "sha256:49622a1ce416de46f2fd42eac603aa7265c4658729f8148abb72e71b5d3eac3b"
+ },
+ "verdict": "PASS",
+ "counts": {
+  "PASS": 4,
+  "FAIL": 0,
+  "SKIP": 0
+ },
+ "verdicts": [
+  {
+   "id": "A1",
+   "statement": "语料向量数 143（对方自述）",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 143,
+   "expect": 143
+  },
+  {
+   "id": "A2",
+   "statement": "语料检查数 146（对方自述）",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 146,
+   "expect": 146
+  },
+  {
+   "id": "A3",
+   "statement": "每个文件都在、且 sha256 与目录一致",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": 72,
+   "expect": 72
+  },
+  {
+   "id": "A4",
+   "statement": "按对方自述算法可独立复现 evaluated_set_digest（1=是）",
+   "verdict": "PASS",
+   "reason": "eq-match",
+   "recomputed": true,
+   "expect": true
+  }
+ ],
+ "receipt_sha256": "sha256:684e6eeb3b20c65c16a0f7480b90064959fdd4e7765bfac429d4d1fa727261cb"
+}

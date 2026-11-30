@@ -1,0 +1,19 @@
+{
+ "name": "10_approx_beyond",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "approx_rel",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "totals.views"
+   },
+   "expect": 3000,
+   "tol": 0.01
+  }
+ ],
+ "expect": {
+  "A": "FAIL:beyond-tol"
+ }
+}

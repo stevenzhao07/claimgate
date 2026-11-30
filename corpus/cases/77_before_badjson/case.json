@@ -1,0 +1,22 @@
+{
+ "name": "77_before_badjson",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "delta_pct",
+   "expect": 10,
+   "before": {
+    "file": "bad.json",
+    "pointer": "v"
+   },
+   "after": {
+    "file": "ev.json",
+    "pointer": "totals.stars"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:before-badjson"
+ }
+}

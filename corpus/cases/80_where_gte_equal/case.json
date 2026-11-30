@@ -1,0 +1,23 @@
+{
+ "name": "80_where_gte_equal",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "count_where",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 3,
+   "where": {
+    "field": "clones_14d",
+    "op": "gte",
+    "value": 0
+   }
+  }
+ ],
+ "expect": {
+  "A": "PASS:count_where-ok"
+ }
+}

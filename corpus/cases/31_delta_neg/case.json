@@ -1,0 +1,27 @@
+{
+ "name": "31_delta_neg",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "delta_pct",
+   "evidence": {
+    "file": "b.json",
+    "pointer": "sf.clones"
+   },
+   "expect": -48.47,
+   "before": {
+    "file": "b.json",
+    "pointer": "sf.clones"
+   },
+   "after": {
+    "file": "a.json",
+    "pointer": "sf.clones"
+   },
+   "tol": 0.005
+  }
+ ],
+ "expect": {
+  "A": "PASS:within-tol"
+ }
+}

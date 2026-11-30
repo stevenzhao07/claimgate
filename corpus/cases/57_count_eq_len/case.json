@@ -1,0 +1,19 @@
+{
+ "name": "57_count_eq_len",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "count_eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]",
+    "aggregate": "len"
+   },
+   "expect": 3
+  }
+ ],
+ "expect": {
+  "A": "PASS:count_eq-ok"
+ }
+}

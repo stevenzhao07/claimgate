@@ -1,0 +1,19 @@
+{
+ "name": "38_bad_agg",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "sum_eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*].clones_14d",
+    "aggregate": "median"
+   },
+   "expect": 1
+  }
+ ],
+ "expect": {
+  "A": "SKIP:badagg"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "30_delta_pos",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "delta_pct",
+   "evidence": {
+    "file": "b.json",
+    "pointer": "p.clones"
+   },
+   "expect": 89.1,
+   "before": {
+    "file": "b.json",
+    "pointer": "p.clones"
+   },
+   "after": {
+    "file": "a.json",
+    "pointer": "p.clones"
+   }
+  }
+ ],
+ "expect": {
+  "A": "PASS:within-tol"
+ }
+}

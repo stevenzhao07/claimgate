@@ -1,0 +1,1914 @@
+{
+ "tool_python": "claimgate/0.2.0",
+ "tool_node": "claimgate-node/0.2.0",
+ "corpus_digest": "sha256:9183ff3a306056b68bb99302811c6f6008a9bbdbeca929189248582f49f08a1f",
+ "cases": 82,
+ "consistent": 82,
+ "mismatches": [],
+ "rows": [
+  {
+   "case": "01_eq_pass",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   }
+  },
+  {
+   "case": "02_eq_mismatch",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   }
+  },
+  {
+   "case": "03_bool_vs_int",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   }
+  },
+  {
+   "case": "04_str_vs_num",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   }
+  },
+  {
+   "case": "05_float_vs_int",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   }
+  },
+  {
+   "case": "06_gte_ok",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:gte-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "gte-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "gte-ok"
+    ]
+   }
+  },
+  {
+   "case": "07_gte_violated",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:gte-violated"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "gte-violated"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "gte-violated"
+    ]
+   }
+  },
+  {
+   "case": "08_lte_ok",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:lte-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "lte-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "lte-ok"
+    ]
+   }
+  },
+  {
+   "case": "09_approx_within",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "10_approx_beyond",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:beyond-tol"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   }
+  },
+  {
+   "case": "11_approx_no_tol",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:not-numeric-or-no-tol"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "not-numeric-or-no-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "not-numeric-or-no-tol"
+    ]
+   }
+  },
+  {
+   "case": "12_exists_ok",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:resolved"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "resolved"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "resolved"
+    ]
+   }
+  },
+  {
+   "case": "13_exists_nopointer",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:nopointer"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "nopointer"
+    ]
+   }
+  },
+  {
+   "case": "14_sum_ok",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:sum_eq-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "sum_eq-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "sum_eq-ok"
+    ]
+   }
+  },
+  {
+   "case": "15_sum_mismatch",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:sum_eq-mismatch"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "sum_eq-mismatch"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "sum_eq-mismatch"
+    ]
+   }
+  },
+  {
+   "case": "16_count_eq_ok",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:count_eq-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   }
+  },
+  {
+   "case": "17_count_where_ok",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:count_where-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "count_where-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "count_where-ok"
+    ]
+   }
+  },
+  {
+   "case": "18_count_where_mismatch",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:count_where-mismatch"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "count_where-mismatch"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "count_where-mismatch"
+    ]
+   }
+  },
+  {
+   "case": "19_count_where_nofield",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:nofield"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "nofield"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "nofield"
+    ]
+   }
+  },
+  {
+   "case": "20_count_where_gt",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:count_where-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "count_where-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "count_where-ok"
+    ]
+   }
+  },
+  {
+   "case": "21_select_num_ok",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "22_select_miss",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:select-miss"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "select-miss"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "select-miss"
+    ]
+   }
+  },
+  {
+   "case": "23_select_ambiguous",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:select-ambiguous"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "select-ambiguous"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "select-ambiguous"
+    ]
+   }
+  },
+  {
+   "case": "24_select_str_ok",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   }
+  },
+  {
+   "case": "25_select_object_fail",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:compare-not-numeric"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "compare-not-numeric"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "compare-not-numeric"
+    ]
+   }
+  },
+  {
+   "case": "26_pct_ok",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "27_pct_mismatch",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:beyond-tol"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   }
+  },
+  {
+   "case": "28_pct_zero_denom",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:denominator-zero"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "denominator-zero"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "denominator-zero"
+    ]
+   }
+  },
+  {
+   "case": "45_pct_rows_numerator",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "29_pct_missing_denom",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:denominator-missing"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "denominator-missing"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "denominator-missing"
+    ]
+   }
+  },
+  {
+   "case": "30_delta_pos",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "31_delta_neg",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "32_delta_before_zero",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:before-zero"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "before-zero"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "before-zero"
+    ]
+   }
+  },
+  {
+   "case": "33_delta_before_missing",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:before-missing"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "before-missing"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "before-missing"
+    ]
+   }
+  },
+  {
+   "case": "34_delta_no_blocks",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:no-evidence"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   }
+  },
+  {
+   "case": "35_file_missing",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:missing"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "missing"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "missing"
+    ]
+   }
+  },
+  {
+   "case": "36_badjson",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:badjson"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "badjson"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "badjson"
+    ]
+   }
+  },
+  {
+   "case": "37_traversal",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:traversal"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "traversal"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "traversal"
+    ]
+   }
+  },
+  {
+   "case": "38_bad_agg",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:badagg"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "badagg"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "badagg"
+    ]
+   }
+  },
+  {
+   "case": "39_bad_where_op",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:badwhere"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "badwhere"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "badwhere"
+    ]
+   }
+  },
+  {
+   "case": "40_no_evidence_field",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:no-evidence"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "no-evidence"
+    ]
+   }
+  },
+  {
+   "case": "41_unknown_op",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:unknown-op"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "unknown-op"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "unknown-op"
+    ]
+   }
+  },
+  {
+   "case": "42_empty_sum",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:noaggdata"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "noaggdata"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "noaggdata"
+    ]
+   }
+  },
+  {
+   "case": "43_count_empty",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:count_eq-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   }
+  },
+  {
+   "case": "44_mean",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "46_wildcard_sum",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:sum_eq-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "sum_eq-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "sum_eq-ok"
+    ]
+   }
+  },
+  {
+   "case": "47_wildcard_nokey",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:noaggdata"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "noaggdata"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "noaggdata"
+    ]
+   }
+  },
+  {
+   "case": "48_agg_max",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "49_agg_min",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "50_agg_mean_direct",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "51_select_ambiguous",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:select-ambiguous"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "select-ambiguous"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "select-ambiguous"
+    ]
+   }
+  },
+  {
+   "case": "52_select_miss",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:select-miss"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "select-miss"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "select-miss"
+    ]
+   }
+  },
+  {
+   "case": "53_select_pick_missing",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:pick-missing"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "pick-missing"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "pick-missing"
+    ]
+   }
+  },
+  {
+   "case": "54_select_str",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   }
+  },
+  {
+   "case": "55_where_not_list",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:where-not-list"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "where-not-list"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "where-not-list"
+    ]
+   }
+  },
+  {
+   "case": "56_exists_empty_list",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:resolved"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "resolved"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "resolved"
+    ]
+   }
+  },
+  {
+   "case": "57_count_eq_len",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:count_eq-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "count_eq-ok"
+    ]
+   }
+  },
+  {
+   "case": "58_unicode_value",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   }
+  },
+  {
+   "case": "59_unicode_filename",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   }
+  },
+  {
+   "case": "60_deep_pointer",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   }
+  },
+  {
+   "case": "61_whole_object_eq",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   }
+  },
+  {
+   "case": "62_bool_true_eq",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:eq-match"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ]
+   }
+  },
+  {
+   "case": "63_bool_vs_one",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   }
+  },
+  {
+   "case": "64_str_vs_num",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:eq-mismatch"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "eq-mismatch"
+    ]
+   }
+  },
+  {
+   "case": "65_mixed_three",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "PASS:eq-match",
+    "B": "FAIL:eq-mismatch",
+    "C": "SKIP:nopointer"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ],
+    "B": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C": [
+     "SKIP",
+     "nopointer"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "eq-match"
+    ],
+    "B": [
+     "FAIL",
+     "eq-mismatch"
+    ],
+    "C": [
+     "SKIP",
+     "nopointer"
+    ]
+   }
+  },
+  {
+   "case": "66_tol_override",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "67_approx_beyond",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:within-tol"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "within-tol"
+    ]
+   }
+  },
+  {
+   "case": "68_gte_exact",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:gte-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "gte-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "gte-ok"
+    ]
+   }
+  },
+  {
+   "case": "69_lte_violated",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:lte-violated"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "lte-violated"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "lte-violated"
+    ]
+   }
+  },
+  {
+   "case": "70_delta_before_missing",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:before-missing"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "before-missing"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "before-missing"
+    ]
+   }
+  },
+  {
+   "case": "71_badselect",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:badselect"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "badselect"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "badselect"
+    ]
+   }
+  },
+  {
+   "case": "72_delta_not_numeric",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:delta-not-numeric"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "delta-not-numeric"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "delta-not-numeric"
+    ]
+   }
+  },
+  {
+   "case": "73_not_numeric",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:not-numeric"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "not-numeric"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "not-numeric"
+    ]
+   }
+  },
+  {
+   "case": "74_agg_not_numeric",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:agg-not-numeric"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "agg-not-numeric"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "agg-not-numeric"
+    ]
+   }
+  },
+  {
+   "case": "75_count_eq_mismatch",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:count_eq-mismatch"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "count_eq-mismatch"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "count_eq-mismatch"
+    ]
+   }
+  },
+  {
+   "case": "76_after_nopointer",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:after-nopointer"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "after-nopointer"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "after-nopointer"
+    ]
+   }
+  },
+  {
+   "case": "77_before_badjson",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:before-badjson"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "before-badjson"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "before-badjson"
+    ]
+   }
+  },
+  {
+   "case": "78_select_tol_band",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:beyond-tol"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   }
+  },
+  {
+   "case": "79_pct_tol_band",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 1,
+   "exit_node": 1,
+   "expect": {
+    "A": "FAIL:beyond-tol"
+   },
+   "py_actual": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "FAIL",
+     "beyond-tol"
+    ]
+   }
+  },
+  {
+   "case": "80_where_gte_equal",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:count_where-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "count_where-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "count_where-ok"
+    ]
+   }
+  },
+  {
+   "case": "81_sum_with_bool_inside",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 0,
+   "exit_node": 0,
+   "expect": {
+    "A": "PASS:sum_eq-ok"
+   },
+   "py_actual": {
+    "A": [
+     "PASS",
+     "sum_eq-ok"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "PASS",
+     "sum_eq-ok"
+    ]
+   }
+  },
+  {
+   "case": "82_sum_only_bools",
+   "python": "PASS",
+   "node": "PASS",
+   "parity": "AGREE",
+   "exit_py": 3,
+   "exit_node": 3,
+   "expect": {
+    "A": "SKIP:noaggdata"
+   },
+   "py_actual": {
+    "A": [
+     "SKIP",
+     "noaggdata"
+    ]
+   },
+   "nd_actual": {
+    "A": [
+     "SKIP",
+     "noaggdata"
+    ]
+   }
+  }
+ ]
+}

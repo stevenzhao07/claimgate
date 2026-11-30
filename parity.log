@@ -1,0 +1,47 @@
+  OK  01_eq_pass               py=0 nd=0 expect✓ nd✓ 一致
+  OK  02_eq_mismatch           py=1 nd=1 expect✓ nd✓ 一致
+  OK  03_bool_vs_int           py=1 nd=1 expect✓ nd✓ 一致
+  OK  04_str_vs_num            py=1 nd=1 expect✓ nd✓ 一致
+  OK  05_float_vs_int          py=0 nd=0 expect✓ nd✓ 一致
+  OK  06_gte_ok                py=0 nd=0 expect✓ nd✓ 一致
+  OK  07_gte_violated          py=1 nd=1 expect✓ nd✓ 一致
+  OK  08_lte_ok                py=0 nd=0 expect✓ nd✓ 一致
+  OK  09_approx_within         py=0 nd=0 expect✓ nd✓ 一致
+  OK  10_approx_beyond         py=1 nd=1 expect✓ nd✓ 一致
+  OK  11_approx_no_tol         py=1 nd=1 expect✓ nd✓ 一致
+  OK  12_exists_ok             py=0 nd=0 expect✓ nd✓ 一致
+  OK  13_exists_nopointer      py=3 nd=3 expect✓ nd✓ 一致
+  OK  14_sum_ok                py=0 nd=0 expect✓ nd✓ 一致
+  OK  15_sum_mismatch          py=1 nd=1 expect✓ nd✓ 一致
+  OK  16_count_eq_ok           py=0 nd=0 expect✓ nd✓ 一致
+  OK  17_count_where_ok        py=0 nd=0 expect✓ nd✓ 一致
+  OK  18_count_where_mismatch  py=1 nd=1 expect✓ nd✓ 一致
+  OK  19_count_where_nofield   py=3 nd=3 expect✓ nd✓ 一致
+  OK  20_count_where_gt        py=0 nd=0 expect✓ nd✓ 一致
+  OK  21_select_num_ok         py=0 nd=0 expect✓ nd✓ 一致
+  OK  22_select_miss           py=3 nd=3 expect✓ nd✓ 一致
+  OK  23_select_ambiguous      py=3 nd=3 expect✓ nd✓ 一致
+  OK  24_select_str_ok         py=0 nd=0 expect✓ nd✓ 一致
+  OK  25_select_object_fail    py=1 nd=1 expect✓ nd✓ 一致
+  OK  26_pct_ok                py=0 nd=0 expect✓ nd✓ 一致
+  OK  27_pct_mismatch          py=1 nd=1 expect✓ nd✓ 一致
+  OK  28_pct_zero_denom        py=3 nd=3 expect✓ nd✓ 一致
+  OK  29_pct_missing_denom     py=3 nd=3 expect✓ nd✓ 一致
+  OK  30_delta_pos             py=0 nd=0 expect✓ nd✓ 一致
+  OK  31_delta_neg             py=0 nd=0 expect✓ nd✓ 一致
+  OK  32_delta_before_zero     py=3 nd=3 expect✓ nd✓ 一致
+  OK  33_delta_before_missing  py=3 nd=3 expect✓ nd✓ 一致
+  OK  34_delta_no_blocks       py=1 nd=1 expect✓ nd✓ 一致
+  OK  35_file_missing          py=3 nd=3 expect✓ nd✓ 一致
+  OK  36_badjson               py=3 nd=3 expect✓ nd✓ 一致
+  OK  37_traversal             py=3 nd=3 expect✓ nd✓ 一致
+  OK  38_bad_agg               py=3 nd=3 expect✓ nd✓ 一致
+  OK  39_bad_where_op          py=3 nd=3 expect✓ nd✓ 一致
+  OK  40_no_evidence_field     py=1 nd=1 expect✓ nd✓ 一致
+  OK  41_unknown_op            py=1 nd=1 expect✓ nd✓ 一致
+  OK  42_empty_sum             py=3 nd=3 expect✓ nd✓ 一致
+  OK  43_count_empty           py=0 nd=0 expect✓ nd✓ 一致
+  OK  44_mean                  py=0 nd=0 expect✓ nd✓ 一致
+------------------------------------------------------------------------
+三层一致（expect / python / node）：44/44
+语料摘要：sha256:a610824a4311319677e3b8a3d37357f89ef5c564e35b9cd14300c4e815f35c79

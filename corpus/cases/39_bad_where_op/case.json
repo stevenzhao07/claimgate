@@ -1,0 +1,23 @@
+{
+ "name": "39_bad_where_op",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "count_where",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 1,
+   "where": {
+    "field": "clones_14d",
+    "op": "between",
+    "value": 1
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:badwhere"
+ }
+}

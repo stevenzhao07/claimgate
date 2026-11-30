@@ -1,0 +1,33 @@
+{
+ "subject": "周监测报告_20261130.md 中对外陈述的数字主张，逐条机器复算",
+ "note": "evidence 指向 claimgate/data/snapshot.json（即上期采集原始快照）",
+ "claims": [
+  {"id": "C1", "statement": "本次采集覆盖 268 个仓", "op": "count_eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "repos[*]", "aggregate": "count"}, "expect": 268},
+  {"id": "C2", "statement": "stars 合计 173", "op": "eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "totals.stars"}, "expect": 173},
+  {"id": "C3", "statement": "forks 合计 12", "op": "eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "totals.forks"}, "expect": 12},
+  {"id": "C4", "statement": "14 天 views 3,064", "op": "eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "totals.views_14d"}, "expect": 3064},
+  {"id": "C5", "statement": "14 天 clones 71,540", "op": "eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "totals.clones_14d"}, "expect": 71540},
+  {"id": "C6", "statement": "Zenodo views 92", "op": "eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "zenodo_23385209.views"}, "expect": 92},
+  {"id": "C7", "statement": "Zenodo downloads 18", "op": "eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "zenodo_23385209.downloads"}, "expect": 18},
+
+  {"id": "C8", "statement": "clones 总数等于逐仓 clones 之和", "op": "sum_eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "repos[*].clones_14d", "aggregate": "sum"}, "expect": 71540},
+  {"id": "C9", "statement": "stars 总数等于逐仓 stars 之和", "op": "sum_eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "repos[*].stars", "aggregate": "sum"}, "expect": 173},
+  {"id": "C10", "statement": "views 总数等于逐仓 views 之和", "op": "sum_eq",
+   "evidence": {"file": "data/snapshot.json", "pointer": "repos[*].views_14d", "aggregate": "sum"}, "expect": 3064}
+ ],
+ "not_expressible_v0_1": [
+  "202/268 仓有克隆 —— 需要按条件计数（filter），v0.1 无此算子",
+  "uibc-core 占比 60% —— 需要按仓名选取（select-by-name）",
+  "clones +89.1% 周环比 —— 需要两快照相除（delta）",
+  "reader-looking 107 仓 / 6,181 条 —— 同上 filter"
+ ]
+}

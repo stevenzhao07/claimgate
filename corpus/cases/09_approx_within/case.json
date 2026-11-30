@@ -1,0 +1,19 @@
+{
+ "name": "09_approx_within",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "approx_rel",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "totals.views"
+   },
+   "expect": 3000,
+   "tol": 0.05
+  }
+ ],
+ "expect": {
+  "A": "PASS:within-tol"
+ }
+}

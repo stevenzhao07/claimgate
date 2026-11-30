@@ -1,0 +1,23 @@
+{
+ "name": "21_select_num_ok",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "select",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 42976,
+   "select": {
+    "field": "full",
+    "value": "z/uibc-core",
+    "pick": "clones_14d"
+   }
+  }
+ ],
+ "expect": {
+  "A": "PASS:within-tol"
+ }
+}

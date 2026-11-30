@@ -1,0 +1,19 @@
+{
+ "name": "75_count_eq_mismatch",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "count_eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]",
+    "aggregate": "count"
+   },
+   "expect": 4
+  }
+ ],
+ "expect": {
+  "A": "FAIL:count_eq-mismatch"
+ }
+}

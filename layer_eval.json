@@ -1,0 +1,85 @@
+{
+ "model": "deepseek-ai/DeepSeek-V3",
+ "layer2": {
+  "eq": {
+   "ok": 14,
+   "n": 14,
+   "fails": [],
+   "sec": 7.7
+  },
+  "exists": {
+   "ok": 2,
+   "n": 2,
+   "fails": [],
+   "sec": 4.0
+  },
+  "gte": {
+   "ok": 4,
+   "n": 4,
+   "fails": [],
+   "sec": 4.7
+  },
+  "lte": {
+   "ok": 2,
+   "n": 2,
+   "fails": [],
+   "sec": 5.6
+  },
+  "approx_rel": {
+   "ok": 9,
+   "n": 9,
+   "fails": [],
+   "sec": 8.8
+  },
+  "sum_eq": {
+   "ok": 5,
+   "n": 5,
+   "fails": [],
+   "sec": 4.6
+  },
+  "count_eq": {
+   "ok": 4,
+   "n": 4,
+   "fails": [],
+   "sec": 4.7
+  },
+  "count_where": {
+   "ok": 4,
+   "n": 4,
+   "fails": [],
+   "sec": 4.5
+  },
+  "select": {
+   "ok": 5,
+   "n": 5,
+   "fails": [],
+   "sec": 9.6
+  },
+  "pct_of": {
+   "ok": 2,
+   "n": 4,
+   "fails": [
+    [
+     "26_pct_ok",
+     "期望 PASS/within-tol 实得 FAIL/beyond-tol"
+    ],
+    [
+     "45_pct_rows_numerator",
+     "期望 PASS/within-tol 实得 FAIL/beyond-tol"
+    ]
+   ],
+   "sec": 8.0
+  },
+  "delta_pct": {
+   "ok": 2,
+   "n": 2,
+   "fails": [],
+   "sec": 7.8
+  }
+ },
+ "layer1": null,
+ "layer2_total": [
+  53,
+  55
+ ]
+}

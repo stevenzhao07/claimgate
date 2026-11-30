@@ -1,0 +1,20 @@
+{
+ "name": "44_mean",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "approx_rel",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "nums[*]",
+    "aggregate": "mean"
+   },
+   "expect": 2.0,
+   "tol": 0.01
+  }
+ ],
+ "expect": {
+  "A": "PASS:within-tol"
+ }
+}

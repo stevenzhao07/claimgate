@@ -1,0 +1,18 @@
+{
+ "name": "63_bool_vs_one",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "totals.flag"
+   },
+   "expect": 1
+  }
+ ],
+ "expect": {
+  "A": "FAIL:eq-mismatch"
+ }
+}

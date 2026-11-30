@@ -1,0 +1,14 @@
+{
+ "name": "34_delta_no_blocks",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "delta_pct",
+   "expect": 100
+  }
+ ],
+ "expect": {
+  "A": "FAIL:no-evidence"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "name": "26_pct_ok",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "pct_of",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 60.06,
+   "select": {
+    "field": "full",
+    "value": "z/uibc-core",
+    "pick": "clones_14d"
+   },
+   "of": {
+    "file": "ev.json",
+    "pointer": "repos[*].clones_14d"
+   }
+  }
+ ],
+ "expect": {
+  "A": "PASS:within-tol"
+ }
+}

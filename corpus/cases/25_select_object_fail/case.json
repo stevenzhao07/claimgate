@@ -1,0 +1,22 @@
+{
+ "name": "25_select_object_fail",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "select",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 1,
+   "select": {
+    "field": "full",
+    "value": "z/uibc-core"
+   }
+  }
+ ],
+ "expect": {
+  "A": "FAIL:compare-not-numeric"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "47_wildcard_nokey",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "sum_eq",
+   "evidence": {
+    "file": "norows.json",
+    "pointer": "rows[*].clones_14d",
+    "aggregate": "sum"
+   },
+   "expect": 0
+  }
+ ],
+ "expect": {
+  "A": "SKIP:noaggdata"
+ }
+}

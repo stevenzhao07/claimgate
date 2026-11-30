@@ -1,0 +1,23 @@
+{
+ "name": "61_whole_object_eq",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "eq",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "totals"
+   },
+   "expect": {
+    "stars": 173,
+    "forks": 12,
+    "views": 3064,
+    "flag": true
+   }
+  }
+ ],
+ "expect": {
+  "A": "PASS:eq-match"
+ }
+}

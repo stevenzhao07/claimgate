@@ -1,0 +1,26 @@
+{
+ "name": "33_delta_before_missing",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "delta_pct",
+   "evidence": {
+    "file": "a.json",
+    "pointer": "p.clones"
+   },
+   "expect": 100,
+   "before": {
+    "file": "gone.json",
+    "pointer": "p.clones"
+   },
+   "after": {
+    "file": "a.json",
+    "pointer": "p.clones"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:before-missing"
+ }
+}

@@ -1,0 +1,41 @@
+  PASS T01 全 PASS                 exit=0 期望=0
+  PASS T02 证据文件缺失                 exit=3 期望=3
+  PASS T03 指针不存在                  exit=3 期望=3
+  PASS T04 bool 冒充 1              exit=1 期望=1
+  PASS T05 字符串冒充数字                exit=1 期望=1
+  PASS T06 数值不符                   exit=1 期望=1
+  PASS T07 无 evidence 字段          exit=1 期望=1
+  PASS T08 路径穿越                   exit=3 期望=3
+  PASS T09 聚合无数据                  exit=3 期望=3
+  PASS T10 容差越界                   exit=1 期望=1
+  PASS T11 容差内                    exit=0 期望=0
+  PASS T12 存在性                    exit=0 期望=0
+  PASS T13 未知算子                   exit=1 期望=1
+  PASS T14 gte 违规                 exit=1 期望=1
+  XX   T15 count_where 命中         exit=1 期望=0
+  XX   T16 count_where 不符         exit=0 期望=1
+  XX   T17 count_where 字段不存在      exit=1 期望=3
+  XX   T18 count_where 等于筛选       exit=1 期望=0
+  XX   T19 select 取值              exit=1 期望=0
+  XX   T20 select 找不到             exit=1 期望=3
+  XX   T21 select 命中多行            exit=1 期望=3
+  XX   T22 pct_of 命中              exit=3 期望=0
+  XX   T23 pct_of 数值不符            exit=3 期望=1
+  PASS T24 pct_of 分母为零            exit=3 期望=3
+  PASS T25 delta_pct 命中 +89.1%    exit=0 期望=0
+  PASS T26 delta_pct 负值 −48.5%    exit=0 期望=0
+  PASS T27 delta_pct 基数零          exit=3 期望=3
+  PASS T28 delta_pct 缺前值文件        exit=3 期望=3
+  PASS T29 delta_pct 无证据块         exit=1 期望=1
+  PASS T30 封条+事后改证                改前=0(期望0) 改后=1(期望1)
+
+合计 21/30 按规格命中
+  未命中： ('T15 count_where 命中', 1, ['  FAIL A     count_where-mismatch 复算=3                    声称=2', '  PASS 0 / FAIL 1 / SKIP 0'])
+  未命中： ('T16 count_where 不符', 0, ['  PASS A     count_where-ok       复算=3                    声称=3', '  PASS 1 / FAIL 0 / SKIP 0'])
+  未命中： ('T17 count_where 字段不存在', 1, ['  FAIL A     count_where-mismatch 复算=3                    声称=0', '  PASS 0 / FAIL 1 / SKIP 0'])
+  未命中： ('T18 count_where 等于筛选', 1, ['  FAIL A     count_where-mismatch 复算=3                    声称=1', '  PASS 0 / FAIL 1 / SKIP 0'])
+  未命中： ('T19 select 取值', 1, ["  FAIL A     compare-not-numeric  复算=[{'full': 'z/uibc-core', 'clones_14d': 42976}, {'full': 'z/other', 'clones_14d': 28564}, {'full': 'z/zero', 'clones_14d': 0}] 声称=42976", '  PASS 0 / FAIL 1 / SKIP 0'])
+  未命中： ('T20 select 找不到', 1, ["  FAIL A     compare-not-numeric  复算=[{'full': 'z/uibc-core', 'clones_14d': 42976}, {'full': 'z/other', 'clones_14d': 28564}, {'full': 'z/zero', 'clones_14d': 0}] 声称=1", '  PASS 0 / FAIL 1 / SKIP 0'])
+  未命中： ('T21 select 命中多行', 1, ["  FAIL A     compare-not-numeric  复算=[{'full': 'a'}, {'full': 'a'}] 声称=1", '  PASS 0 / FAIL 1 / SKIP 0'])
+  未命中： ('T22 pct_of 命中', 3, ['  SKIP A     denominator-zero     复算=None                 声称=60.06', '  PASS 0 / FAIL 0 / SKIP 1'])
+  未命中： ('T23 pct_of 数值不符', 3, ['  SKIP A     denominator-zero     复算=None                 声称=50.0', '  PASS 0 / FAIL 0 / SKIP 1'])

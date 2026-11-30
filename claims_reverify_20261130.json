@@ -1,0 +1,40 @@
+{
+ "subject": "reverify（第三方）公开主张",
+ "note": "来源 https://blog.tobira.ai/agent-claim-verification-evidence-receipts/ ；within_53h 为派生字段，原始时间戳见同文件 releases[*].published_at",
+ "claims": [
+  {
+   "id": "R1",
+   "statement": "2026-09-02 切首个 tag",
+   "op": "eq",
+   "evidence": {
+    "file": "data/reverify_releases.json",
+    "pointer": "releases[0].date"
+   },
+   "expect": "2026-09-02"
+  },
+  {
+   "id": "R2",
+   "statement": "其后 53 小时内发了 15 个 release",
+   "op": "count_where",
+   "evidence": {
+    "file": "data/reverify_releases.json",
+    "pointer": "releases[*]"
+   },
+   "where": {
+    "field": "within_53h",
+    "op": "eq",
+    "value": true
+   },
+   "expect": 15
+  },
+  {
+   "id": "R3",
+   "statement": "仓库存在且当前 stars 与 1,090 可比（时点值，仅记录）",
+   "op": "exists",
+   "evidence": {
+    "file": "data/reverify_releases.json",
+    "pointer": "repo.stars"
+   }
+  }
+ ]
+}

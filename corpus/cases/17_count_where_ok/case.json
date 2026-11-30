@@ -1,0 +1,23 @@
+{
+ "name": "17_count_where_ok",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "count_where",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "repos[*]"
+   },
+   "expect": 2,
+   "where": {
+    "field": "clones_14d",
+    "op": "gte",
+    "value": 100
+   }
+  }
+ ],
+ "expect": {
+  "A": "PASS:count_where-ok"
+ }
+}

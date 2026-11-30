@@ -1,0 +1,45 @@
+{
+ "subject": "claimgate 公开语料自身主张",
+ "claims": [
+  {
+   "id": "K1",
+   "statement": "语料用例数 82",
+   "op": "eq",
+   "evidence": {
+    "file": "corpus/verify_recompute.json",
+    "pointer": "recomputed.case_count"
+   },
+   "expect": 82
+  },
+  {
+   "id": "K2",
+   "statement": "语料文件数 182",
+   "op": "eq",
+   "evidence": {
+    "file": "corpus/verify_recompute.json",
+    "pointer": "recomputed.file_count"
+   },
+   "expect": 182
+  },
+  {
+   "id": "K3",
+   "statement": "逐文件 sha256 与索引一致",
+   "op": "eq",
+   "evidence": {
+    "file": "corpus/verify_recompute.json",
+    "pointer": "checks.per_file_sha256_match"
+   },
+   "expect": true
+  },
+  {
+   "id": "K4",
+   "statement": "按索引自述算法可复现 corpus_digest",
+   "op": "eq",
+   "evidence": {
+    "file": "corpus/verify_recompute.json",
+    "pointer": "checks.digest_match"
+   },
+   "expect": true
+  }
+ ]
+}

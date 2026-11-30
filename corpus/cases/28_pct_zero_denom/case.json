@@ -1,0 +1,22 @@
+{
+ "name": "28_pct_zero_denom",
+ "claims": [
+  {
+   "id": "A",
+   "statement": "A",
+   "op": "pct_of",
+   "evidence": {
+    "file": "ev.json",
+    "pointer": "denom_zero.v"
+   },
+   "expect": 10,
+   "of": {
+    "file": "ev.json",
+    "pointer": "denom_zero.v"
+   }
+  }
+ ],
+ "expect": {
+  "A": "SKIP:denominator-zero"
+ }
+}
