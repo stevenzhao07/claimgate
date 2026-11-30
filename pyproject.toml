@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claimgate-cli"
+version = "0.2.0"
+description = "Deterministic claim checker: recompute a published number from its evidence and seal the verdict."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Steven Zhao" }]
+keywords = ["claims", "evidence", "verification", "receipts", "audit"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Quality Assurance",
+]
+[project.urls]
+Source = "https://github.com/stevenzhao07/claimgate"
+Issues = "https://github.com/stevenzhao07/claimgate/issues"
+
+[project.scripts]
+claimgate = "claimgate:main"
+
+[tool.setuptools]
+py-modules = ["claimgate"]
+
+[tool.setuptools.package-data]
+claimgate = []
